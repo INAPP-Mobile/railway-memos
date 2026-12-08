@@ -1,6 +1,6 @@
 # Memos — Railway Deployment Template
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/new/template/memos-3)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/memos-5)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/INAPP-Mobile/railway-memos/main/og-image.svg" alt="Memos on Railway" width="100%">
@@ -54,7 +54,7 @@ All screenshots captured from a live Railway deployment at [memos-production-220
 
 ## One-Click Deploy
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/new/template/memos-3)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/memos-5)
 
 Click the button above and Railway will:
 1. Clone this template repository
